@@ -1,5 +1,5 @@
 ## About Intuz
-This library is maintained by [Intuz](https://www.intuz.com) — an AI-first software development company specializing in https://www.intuz.com/generative-ai-development and [https://www.intuz.com/machine-learning-development-services](https://www.intuz.com/machine-learning-development-services).
+This library is maintained by [Intuz](https://www.intuz.com) — an AI-first software development company specializing in [generative-ai-development](https://www.intuz.com/generative-ai-development) and [machine-learning-development-services](https://www.intuz.com/machine-learning-development-services).
 <br><br>
 
 # Gen AI Research Assistant
