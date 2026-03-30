@@ -2,60 +2,90 @@
 This library is maintained by [Intuz](https://www.intuz.com) — an AI-first software development company specializing in [generative-ai-development](https://www.intuz.com/generative-ai-development) and [machine-learning-development-services](https://www.intuz.com/machine-learning-development-services).
 <br><br>
 
-# Research Based Chatbot
+# Research-Based Chatbot
 
 ## Problem Statement
 
-Businesses across various sectors—such as pharmaceuticals, finance, technology, and manufacturing—struggle to efficiently extract actionable insights from the growing body of scientific literature. With the sheer volume of research papers, journals, and whitepapers being published every day, decision-makers often find it overwhelming and time-consuming to sift through vast amounts of information to identify relevant knowledge that could aid in solving business challenges. 
+Businesses across various sectors — pharmaceuticals, finance, technology, and manufacturing — struggle
+to efficiently extract actionable insights from the growing body of scientific literature. With the
+sheer volume of research papers, journals, and whitepapers published every day, decision-makers find
+it overwhelming and time-consuming to sift through vast amounts of information to identify relevant
+knowledge that could aid in solving business challenges.
 
-For instance, in the pharmaceutical industry, R&D teams spend countless hours reviewing research publications to identify breakthroughs in drug discovery, efficacy studies, or clinical trials. However, manually searching through these papers often results in missed insights, wasted resources, and delayed innovations. 
-
-Similarly, businesses in other sectors often face difficulty understanding complex academic content that is highly technical and written in domain-specific jargon. 
-
----
-
-## Challenges / Current Market Scenario
-
-* **Overwhelming Information:** There is an explosion of scientific publications, and without proper filtering and summarization, businesses struggle to make use of relevant insights in real-time. 
-* **Time-Consuming Process:** Sifting through research papers manually is a labor-intensive process. It can take weeks for a business team to identify relevant content to solve a specific use case, making it difficult to act quickly on new opportunities or challenges. 
-* **Lack of Domain Expertise:** Even experienced professionals may find it challenging to comprehend highly specialized research in domains they are not familiar with. This can lead to misinterpretations or the inability to extract useful insights. 
-* **Fragmented Information:** Research publications are scattered across various databases, journals, and repositories, making it difficult to access relevant content in one centralized location. 
-* **Lack of Contextualization:** Research papers often present information in a very academic style, making it difficult to immediately see how it applies to a real-world business problem. 
+For instance, R&D teams in the pharmaceutical industry spend countless hours reviewing publications
+to identify breakthroughs in drug discovery, efficacy studies, or clinical trials. Manual searching
+often results in missed insights, wasted resources, and delayed innovations. Businesses in other
+sectors face similar difficulty understanding complex academic content written in domain-specific jargon.
 
 ---
 
-## Solution: Generative AI Chatbot for Research Insights
+## 🚧 Challenges / Current Market Scenario
 
-The generative AI chatbot leverages advanced natural language processing (NLP) and machine learning algorithms to analyze vast amounts of research literature and generate concise, relevant, and actionable insights tailored to specific business use cases. 
+**Overwhelming Information**
+An explosion of scientific publications means that without proper filtering and summarisation,
+businesses struggle to make use of relevant insights in real-time.
+
+**Time-Consuming Process**
+Sifting through research papers manually is labour-intensive. It can take weeks for a business team
+to identify content relevant to a specific use case, making it difficult to act quickly on new
+opportunities or challenges.
+
+**Lack of Domain Expertise**
+Even experienced professionals may struggle to comprehend highly specialised research outside their
+primary domain, leading to misinterpretations or an inability to extract useful insights.
+
+**Fragmented Information**
+Research publications are scattered across various databases, journals, and repositories, making
+centralised access to relevant content difficult.
+
+**Lack of Contextualisation**
+Research papers are written in an academic style that makes it difficult to immediately see how
+findings apply to a real-world business problem.
+
+---
+
+## 💡 Solution: Generative AI Chatbot for Research Insights
+
+The generative AI chatbot leverages advanced natural language processing (NLP) and machine learning
+to analyse vast amounts of research literature and generate concise, relevant, and actionable insights
+tailored to specific business use cases.
 
 ### Key Features
 
-* **Automated Research Digest:** The AI chatbot automatically scans uploaded research journals, identifies key findings, and creates summaries of research papers in easy-to-understand language, providing a quick overview of critical insights for business leaders. 
-
-* **Customizable Queries:** Users can ask highly specific questions related to their business problems, and the chatbot will return answers based on the most relevant research, ensuring that the response is tailored to their exact needs. 
-
-* **Real-Time Answering:** The generative AI can process large volumes of academic content almost instantly, providing real-time responses to user queries, drastically reducing the time spent on research. 
-
-* **Cross-Disciplinary Knowledge:** By understanding the context of a user's question, the AI can bridge gaps between disciplines. For example, it could help a pharmaceutical company understand business implications from the intersection of medical research and regulatory frameworks. 
-
-* **Contextualization of Research:** The AI bot helps users connect the findings in research papers to specific business problems, providing context that bridges academic insights with business goals. 
-
-* **Continuous Learning:** As more research journals are uploaded, the chatbot continuously updates its knowledge base, ensuring it stays current with the latest trends, findings, and innovations. 
+| Feature | Description |
+|---|---|
+| **Automated Research Digest** | Automatically scans uploaded journals, identifies key findings, and creates plain-language summaries for business leaders |
+| **Customisable Queries** | Users ask specific questions about their business problems; the chatbot returns answers grounded in the most relevant research |
+| **Real-Time Answering** | Processes large volumes of academic content almost instantly, drastically reducing manual research time |
+| **Cross-Disciplinary Knowledge** | Bridges gaps between disciplines — e.g. helping a pharma company connect medical research with regulatory frameworks |
+| **Contextualisation of Research** | Links paper findings to specific business problems, bridging academic insights with business goals |
+| **Continuous Learning** | Updates its knowledge base as new journals are uploaded, staying current with the latest trends and innovations |
 
 ---
 
-## Outcome / Results
+## ✅ Outcomes & Results
 
-* **Enhanced Decision-Making:** With instant access to the latest and most relevant research insights, business leaders can make informed decisions faster, allowing companies to capitalize on new opportunities, mitigate risks, and stay ahead of industry trends. 
+**Enhanced Decision-Making**
+Instant access to relevant research insights allows business leaders to make informed decisions faster
+— capitalising on new opportunities, mitigating risks, and staying ahead of industry trends.
 
-* **Time and Cost Efficiency:** By automating the research process, businesses save valuable time and resources that would otherwise be spent manually combing through papers. This results in quicker time-to-market for new products, solutions, or services. 
+**Time and Cost Efficiency**
+Automating the research process saves valuable time and resources otherwise spent manually combing
+through papers, resulting in quicker time-to-market for new products, solutions, or services.
 
-* **Improved Collaboration:** The chatbot democratizes access to specialized knowledge, enabling cross-functional teams—R&D, marketing, regulatory, and product development—to collaborate effectively by speaking a common language facilitated by the bot. 
+**Improved Collaboration**
+The chatbot democratises access to specialised knowledge, enabling cross-functional teams — R&D,
+marketing, regulatory, and product development — to collaborate effectively through a shared
+knowledge layer.
 
-* **Scalability:** The AI chatbot can scale to handle large volumes of research, making it ideal for industries that produce massive amounts of new knowledge every day, such as healthcare, engineering, and AI. 
+**Scalability**
+Handles large volumes of research at scale, making it ideal for high-output industries such as
+healthcare, engineering, and AI.
 
-* **Business Growth:** Companies using the chatbot can drive innovation more effectively. For instance, a pharmaceutical company using the bot may discover new drug formulations or market applications faster than competitors, leading to increased revenue and market share. 
-
+**Business Growth**
+Companies leveraging the chatbot can drive innovation more effectively. For example, a pharmaceutical
+company may discover new drug formulations or market applications faster than competitors, leading
+to increased revenue and market share.
 
 # Gen AI Research Assistant
 
